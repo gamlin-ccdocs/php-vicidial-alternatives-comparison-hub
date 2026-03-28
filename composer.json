@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/vicidial-alternatives-comparison-hub",
+    "description": "VICIdial vs Every Alternative: Honest Comparisons With Real Pricing",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "alternatives",
+        "comparison",
+        "hub"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-alternatives-comparison-hub/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialAlternativesComparisonHub\\": "src/"
+        }
+    }
+}
